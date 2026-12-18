@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Agnello Studio">
+  <!-- Agnello Studio logo (user 2026-12-18): dark ring, green disk, four-point star made of four circles -->
+  <defs>
+    <clipPath id="disk"><circle cx="50" cy="50" r="40"/></clipPath>
+  </defs>
+  <circle cx="50" cy="50" r="49" fill="#18191B"/>
+  <circle cx="50" cy="50" r="40" fill="#2AAB6B"/>
+  <path d="M50 10 A40 40 0 0 0 90 50 A40 40 0 0 0 50 90 A40 40 0 0 0 10 50 A40 40 0 0 0 50 10 Z" fill="#32D376"/>
+  <g clip-path="url(#disk)" fill="none" stroke="#1F9A5B" stroke-width="1.8">
+    <circle cx="10" cy="10" r="40"/>
+    <circle cx="90" cy="10" r="40"/>
+    <circle cx="10" cy="90" r="40"/>
+    <circle cx="90" cy="90" r="40"/>
+  </g>
+</svg>
