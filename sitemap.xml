@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Site address (user 2026-12-18). If a custom domain is added later, replace it here and in robots.txt. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://agnellostudiogames-dev.github.io/</loc></url>
+  <url><loc>https://agnellostudiogames-dev.github.io/games.html</loc></url>
+  <url><loc>https://agnellostudiogames-dev.github.io/games/wanderer-hero.html</loc></url>
+  <url><loc>https://agnellostudiogames-dev.github.io/about.html</loc></url>
+  <url><loc>https://agnellostudiogames-dev.github.io/contact.html</loc></url>
+  <url><loc>https://agnellostudiogames-dev.github.io/privacy.html</loc></url>
+</urlset>

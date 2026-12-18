@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://agnellostudiogames-dev.github.io/sitemap.xml
