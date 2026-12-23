@@ -778,7 +778,7 @@ h1, h2 { color: #0f2a1d; }
 
 .notfound { background: var(--band); }
 .notfound::before { background: none; }
-.notfound .hero__title { color: #fff; }
+.notfound .hero__title, .notfound h1 { color: #fff; }
 .notfound .hero__tagline { color: rgba(255, 255, 255, .86); }
 .notfound .code { color: #bdf5d4; }
 
